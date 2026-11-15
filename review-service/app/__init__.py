@@ -8,6 +8,7 @@ import logging
 
 from dotenv import load_dotenv
 from flask import Flask, jsonify
+from flask_cors import CORS
 
 from app.database import init_db
 from app.routes.review_routes import review_bp
@@ -20,6 +21,10 @@ def create_app():
 
     app = Flask(__name__)
 
+    # Izinkan browser dari origin lain
+    # (misalnya frontend React) memanggil API ini.
+    CORS(app)
+
     app.logger.setLevel(logging.INFO)
 
     init_db()
@@ -31,11 +36,11 @@ def create_app():
     def health():
         return jsonify({
             "status": "ok",
-            "service": "review-service",
+            "service": "review-service"
         })
 
     # Flask membalas 404 dan 405 dengan halaman HTML.
-    # Kita ubah jadi JSON seperti service lain.
+    # Kita ubah menjadi JSON seperti service lain.
     @app.errorhandler(404)
     def not_found(_error):
         return jsonify({
