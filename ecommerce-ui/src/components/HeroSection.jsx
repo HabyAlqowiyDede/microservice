@@ -2,7 +2,7 @@ export default function HeroSection() {
   return (
     <section className="grid grid-cols-1 gap-3 sm:gap-5 lg:grid-cols-3">
       {/* Card Utama */}
-      <div className="relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-2xl bg-[#173F35] p-5 text-[#F5F0E5] shadow-sm sm:min-h-[260px] sm:p-7 lg:col-span-2">
+      <div className="relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-l-2xl bg-[#173F35] p-5 text-[#F5F0E5] shadow-sm sm:min-h-[260px] sm:p-7 lg:col-span-2">
         <div>
           <span className="text-[10px] font-semibold tracking-[0.22em] text-[#D9CDB7] sm:text-xs">
             SELAMAT DATANG
@@ -42,7 +42,7 @@ export default function HeroSection() {
 
         {/* Activity */}
         <div className="flex min-h-[145px] flex-col justify-between rounded-2xl border border-[#C8D6C5] bg-[#DCE5D9] p-4 sm:min-h-[155px] sm:p-5">
-          <div className="text-xl text-[#315C49] sm:text-2xl">✧</div>
+          <div className="text-xl text-[#315C49] sm:text-2xl">✿</div>
 
           <div>
             <h3 className="text-sm font-semibold text-[#173F35] sm:text-xl">

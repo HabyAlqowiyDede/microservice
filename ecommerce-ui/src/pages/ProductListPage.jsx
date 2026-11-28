@@ -10,7 +10,7 @@ function SectionHeading({ title }) {
           {eyebrow}
         </p> */}
 
-      <h2 className="mt-2.5 text-3xl font-bold tracking-tight text-stone-900 sm:text-3xl">
+      <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-stone-900 sm:text-2xl">
         {title}
       </h2>
     </div>
@@ -29,7 +29,6 @@ export default function ProductListPage() {
 
   // 4 produk terbaik
   const bestsellers = sortedProducts.slice(0, 3);
-
   // Semua produk
   const otherProducts = sortedProducts;
   return (
